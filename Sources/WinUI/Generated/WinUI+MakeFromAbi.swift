@@ -721,6 +721,14 @@ fileprivate func makeRadioButtonsFrom(abi: WindowsFoundation.IInspectable) -> An
     return RadioButtons(fromAbi: abi)
 }
 
+fileprivate func makeRichTextBlockFrom(abi: WindowsFoundation.IInspectable) -> Any {
+    return RichTextBlock(fromAbi: abi)
+}
+
+fileprivate func makeRichTextBlockOverflowFrom(abi: WindowsFoundation.IInspectable) -> Any {
+    return RichTextBlockOverflow(fromAbi: abi)
+}
+
 fileprivate func makeRowDefinitionFrom(abi: WindowsFoundation.IInspectable) -> Any {
     return RowDefinition(fromAbi: abi)
 }
@@ -1037,6 +1045,14 @@ fileprivate func makeRelativeSourceFrom(abi: WindowsFoundation.IInspectable) -> 
     return RelativeSource(fromAbi: abi)
 }
 
+fileprivate func makeBlockFrom(abi: WindowsFoundation.IInspectable) -> Any {
+    return Block(fromAbi: abi)
+}
+
+fileprivate func makeBlockCollectionFrom(abi: WindowsFoundation.IInspectable) -> Any {
+    return BlockCollection(fromAbi: abi)
+}
+
 fileprivate func makeHyperlinkFrom(abi: WindowsFoundation.IInspectable) -> Any {
     return Hyperlink(fromAbi: abi)
 }
@@ -1051,6 +1067,10 @@ fileprivate func makeInlineFrom(abi: WindowsFoundation.IInspectable) -> Any {
 
 fileprivate func makeInlineCollectionFrom(abi: WindowsFoundation.IInspectable) -> Any {
     return InlineCollection(fromAbi: abi)
+}
+
+fileprivate func makeParagraphFrom(abi: WindowsFoundation.IInspectable) -> Any {
+    return Paragraph(fromAbi: abi)
 }
 
 fileprivate func makeRunFrom(abi: WindowsFoundation.IInspectable) -> Any {
@@ -1991,6 +2011,8 @@ public class __MakeFromAbi: MakeFromAbi {
             case "ProgressRingTemplateSettings": return makeProgressRingTemplateSettingsFrom(abi: abi)
             case "RadioButton": return makeRadioButtonFrom(abi: abi)
             case "RadioButtons": return makeRadioButtonsFrom(abi: abi)
+            case "RichTextBlock": return makeRichTextBlockFrom(abi: abi)
+            case "RichTextBlockOverflow": return makeRichTextBlockOverflowFrom(abi: abi)
             case "RowDefinition": return makeRowDefinitionFrom(abi: abi)
             case "RowDefinitionCollection": return makeRowDefinitionCollectionFrom(abi: abi)
             case "ScrollView": return makeScrollViewFrom(abi: abi)
@@ -2070,10 +2092,13 @@ public class __MakeFromAbi: MakeFromAbi {
             case "ItemIndexRange": return makeItemIndexRangeFrom(abi: abi)
             case "PropertyChangedEventArgs": return makePropertyChangedEventArgsFrom(abi: abi)
             case "RelativeSource": return makeRelativeSourceFrom(abi: abi)
+            case "Block": return makeBlockFrom(abi: abi)
+            case "BlockCollection": return makeBlockCollectionFrom(abi: abi)
             case "Hyperlink": return makeHyperlinkFrom(abi: abi)
             case "HyperlinkClickEventArgs": return makeHyperlinkClickEventArgsFrom(abi: abi)
             case "Inline": return makeInlineFrom(abi: abi)
             case "InlineCollection": return makeInlineCollectionFrom(abi: abi)
+            case "Paragraph": return makeParagraphFrom(abi: abi)
             case "Run": return makeRunFrom(abi: abi)
             case "Span": return makeSpanFrom(abi: abi)
             case "TextElement": return makeTextElementFrom(abi: abi)
