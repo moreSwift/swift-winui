@@ -10824,6 +10824,597 @@ open class RadioButtons : WinUI.Control {
     }
 }
 
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock)
+public final class RichTextBlock : WinUI.FrameworkElement {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IRichTextBlock
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRichTextBlock
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public static func from(abi: ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRichTextBlock>?) -> RichTextBlock? {
+        guard let abi = abi else { return nil }
+        return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+    }
+
+    @_spi(WinRTInternal)
+    override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    override public init() {
+        super.init(fromAbi: try! RoActivateInstance(HString("Microsoft.UI.Xaml.Controls.RichTextBlock")))
+    }
+
+    private static let _IRichTextBlockStatics: __ABI_Microsoft_UI_Xaml_Controls.IRichTextBlockStatics = try! RoGetActivationFactory(HString("Microsoft.UI.Xaml.Controls.RichTextBlock"))
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.characterspacingproperty)
+    public static var characterSpacingProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_CharacterSpacingPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.fontfamilyproperty)
+    public static var fontFamilyProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_FontFamilyPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.fontsizeproperty)
+    public static var fontSizeProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_FontSizePropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.fontstretchproperty)
+    public static var fontStretchProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_FontStretchPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.fontstyleproperty)
+    public static var fontStyleProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_FontStylePropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.fontweightproperty)
+    public static var fontWeightProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_FontWeightPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.foregroundproperty)
+    public static var foregroundProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_ForegroundPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.hasoverflowcontentproperty)
+    public static var hasOverflowContentProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_HasOverflowContentPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.horizontaltextalignmentproperty)
+    public static var horizontalTextAlignmentProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_HorizontalTextAlignmentPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.iscolorfontenabledproperty)
+    public static var isColorFontEnabledProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_IsColorFontEnabledPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.istextscalefactorenabledproperty)
+    public static var isTextScaleFactorEnabledProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_IsTextScaleFactorEnabledPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.istextselectionenabledproperty)
+    public static var isTextSelectionEnabledProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_IsTextSelectionEnabledPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.istexttrimmedproperty)
+    public static var isTextTrimmedProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_IsTextTrimmedPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.lineheightproperty)
+    public static var lineHeightProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_LineHeightPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.linestackingstrategyproperty)
+    public static var lineStackingStrategyProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_LineStackingStrategyPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.maxlinesproperty)
+    public static var maxLinesProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_MaxLinesPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.opticalmarginalignmentproperty)
+    public static var opticalMarginAlignmentProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_OpticalMarginAlignmentPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.overflowcontenttargetproperty)
+    public static var overflowContentTargetProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_OverflowContentTargetPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.paddingproperty)
+    public static var paddingProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_PaddingPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.selectedtextproperty)
+    public static var selectedTextProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_SelectedTextPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.selectionflyoutproperty)
+    public static var selectionFlyoutProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_SelectionFlyoutPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.selectionhighlightcolorproperty)
+    public static var selectionHighlightColorProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_SelectionHighlightColorPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.textalignmentproperty)
+    public static var textAlignmentProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_TextAlignmentPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.textdecorationsproperty)
+    public static var textDecorationsProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_TextDecorationsPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.textindentproperty)
+    public static var textIndentProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_TextIndentPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.textlineboundsproperty)
+    public static var textLineBoundsProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_TextLineBoundsPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.textreadingorderproperty)
+    public static var textReadingOrderProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_TextReadingOrderPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.texttrimmingproperty)
+    public static var textTrimmingProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_TextTrimmingPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.textwrappingproperty)
+    public static var textWrappingProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockStatics.get_TextWrappingPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.selectall)
+    public func selectAll() throws {
+        try _default.SelectAllImpl()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.select)
+    public func select(_ start: WinUI.TextPointer!, _ end: WinUI.TextPointer!) throws {
+        try _default.SelectImpl(start, end)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.getpositionfrompoint)
+    public func getPositionFromPoint(_ point: WindowsFoundation.Point) throws -> WinUI.TextPointer! {
+        try _default.GetPositionFromPointImpl(point)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.copyselectiontoclipboard)
+    public func copySelectionToClipboard() throws {
+        try _default.CopySelectionToClipboardImpl()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.baselineoffset)
+    public var baselineOffset : Double {
+        get { try! _default.get_BaselineOffsetImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.blocks)
+    public var blocks : WinUI.BlockCollection! {
+        get { try! _default.get_BlocksImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.characterspacing)
+    public var characterSpacing : Int32 {
+        get { try! _default.get_CharacterSpacingImpl() }
+        set { try! _default.put_CharacterSpacingImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.contentend)
+    public var contentEnd : WinUI.TextPointer! {
+        get { try! _default.get_ContentEndImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.contentstart)
+    public var contentStart : WinUI.TextPointer! {
+        get { try! _default.get_ContentStartImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.fontfamily)
+    public var fontFamily : WinUI.FontFamily! {
+        get { try! _default.get_FontFamilyImpl() }
+        set { try! _default.put_FontFamilyImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.fontsize)
+    public var fontSize : Double {
+        get { try! _default.get_FontSizeImpl() }
+        set { try! _default.put_FontSizeImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.fontstretch)
+    public var fontStretch : UWP.FontStretch {
+        get { try! _default.get_FontStretchImpl() }
+        set { try! _default.put_FontStretchImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.fontstyle)
+    public var fontStyle : UWP.FontStyle {
+        get { try! _default.get_FontStyleImpl() }
+        set { try! _default.put_FontStyleImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.fontweight)
+    public var fontWeight : UWP.FontWeight {
+        get { try! _default.get_FontWeightImpl() }
+        set { try! _default.put_FontWeightImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.foreground)
+    public var foreground : WinUI.Brush! {
+        get { try! _default.get_ForegroundImpl() }
+        set { try! _default.put_ForegroundImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.hasoverflowcontent)
+    public var hasOverflowContent : Bool {
+        get { try! _default.get_HasOverflowContentImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.horizontaltextalignment)
+    public var horizontalTextAlignment : WinUI.TextAlignment {
+        get { try! _default.get_HorizontalTextAlignmentImpl() }
+        set { try! _default.put_HorizontalTextAlignmentImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.iscolorfontenabled)
+    public var isColorFontEnabled : Bool {
+        get { try! _default.get_IsColorFontEnabledImpl() }
+        set { try! _default.put_IsColorFontEnabledImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.istextscalefactorenabled)
+    public var isTextScaleFactorEnabled : Bool {
+        get { try! _default.get_IsTextScaleFactorEnabledImpl() }
+        set { try! _default.put_IsTextScaleFactorEnabledImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.istextselectionenabled)
+    public var isTextSelectionEnabled : Bool {
+        get { try! _default.get_IsTextSelectionEnabledImpl() }
+        set { try! _default.put_IsTextSelectionEnabledImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.istexttrimmed)
+    public var isTextTrimmed : Bool {
+        get { try! _default.get_IsTextTrimmedImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.lineheight)
+    public var lineHeight : Double {
+        get { try! _default.get_LineHeightImpl() }
+        set { try! _default.put_LineHeightImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.linestackingstrategy)
+    public var lineStackingStrategy : WinUI.LineStackingStrategy {
+        get { try! _default.get_LineStackingStrategyImpl() }
+        set { try! _default.put_LineStackingStrategyImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.maxlines)
+    public var maxLines : Int32 {
+        get { try! _default.get_MaxLinesImpl() }
+        set { try! _default.put_MaxLinesImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.opticalmarginalignment)
+    public var opticalMarginAlignment : WinUI.OpticalMarginAlignment {
+        get { try! _default.get_OpticalMarginAlignmentImpl() }
+        set { try! _default.put_OpticalMarginAlignmentImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.overflowcontenttarget)
+    public var overflowContentTarget : RichTextBlockOverflow! {
+        get { try! _default.get_OverflowContentTargetImpl() }
+        set { try! _default.put_OverflowContentTargetImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.padding)
+    public var padding : WinUI.Thickness {
+        get { try! _default.get_PaddingImpl() }
+        set { try! _default.put_PaddingImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.selectedtext)
+    public var selectedText : String {
+        get { try! _default.get_SelectedTextImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.selectionend)
+    public var selectionEnd : WinUI.TextPointer! {
+        get { try! _default.get_SelectionEndImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.selectionflyout)
+    public var selectionFlyout : WinUI.FlyoutBase! {
+        get { try! _default.get_SelectionFlyoutImpl() }
+        set { try! _default.put_SelectionFlyoutImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.selectionhighlightcolor)
+    public var selectionHighlightColor : WinUI.SolidColorBrush! {
+        get { try! _default.get_SelectionHighlightColorImpl() }
+        set { try! _default.put_SelectionHighlightColorImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.selectionstart)
+    public var selectionStart : WinUI.TextPointer! {
+        get { try! _default.get_SelectionStartImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.textalignment)
+    public var textAlignment : WinUI.TextAlignment {
+        get { try! _default.get_TextAlignmentImpl() }
+        set { try! _default.put_TextAlignmentImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.textdecorations)
+    public var textDecorations : UWP.TextDecorations {
+        get { try! _default.get_TextDecorationsImpl() }
+        set { try! _default.put_TextDecorationsImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.texthighlighters)
+    public var textHighlighters : WindowsFoundation.AnyIVector<WinUI.TextHighlighter?>! {
+        get { try! _default.get_TextHighlightersImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.textindent)
+    public var textIndent : Double {
+        get { try! _default.get_TextIndentImpl() }
+        set { try! _default.put_TextIndentImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.textlinebounds)
+    public var textLineBounds : WinUI.TextLineBounds {
+        get { try! _default.get_TextLineBoundsImpl() }
+        set { try! _default.put_TextLineBoundsImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.textreadingorder)
+    public var textReadingOrder : WinUI.TextReadingOrder {
+        get { try! _default.get_TextReadingOrderImpl() }
+        set { try! _default.put_TextReadingOrderImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.texttrimming)
+    public var textTrimming : WinUI.TextTrimming {
+        get { try! _default.get_TextTrimmingImpl() }
+        set { try! _default.put_TextTrimmingImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.textwrapping)
+    public var textWrapping : WinUI.TextWrapping {
+        get { try! _default.get_TextWrappingImpl() }
+        set { try! _default.put_TextWrappingImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.contextmenuopening)
+    public lazy var contextMenuOpening : Event<ContextMenuOpeningEventHandler> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_ContextMenuOpeningImpl($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_ContextMenuOpeningImpl($0)
+       }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.istexttrimmedchanged)
+    public lazy var isTextTrimmedChanged : Event<TypedEventHandler<RichTextBlock?, IsTextTrimmedChangedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_IsTextTrimmedChangedImpl($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_IsTextTrimmedChangedImpl($0)
+       }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock.selectionchanged)
+    public lazy var selectionChanged : Event<WinUI.RoutedEventHandler> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_SelectionChangedImpl($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_SelectionChangedImpl($0)
+       }
+      )
+    }()
+
+    internal enum IFrameworkElementOverrides : ComposableImpl {
+        internal typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CIFrameworkElementOverrides
+        internal typealias SwiftABI = __ABI_Microsoft_UI_Xaml.IFrameworkElementOverrides
+        internal typealias Class = RichTextBlock
+        internal typealias SwiftProjection = WinRTClassWeakReference<Class>
+        internal enum Default : AbiInterface {
+            internal typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRichTextBlock
+            internal typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IRichTextBlock
+        }
+    }
+    internal typealias Composable = IFrameworkElementOverrides
+    deinit {
+        _default = nil
+    }
+}
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblockoverflow)
+public final class RichTextBlockOverflow : WinUI.FrameworkElement {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IRichTextBlockOverflow
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRichTextBlockOverflow
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public static func from(abi: ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRichTextBlockOverflow>?) -> RichTextBlockOverflow? {
+        guard let abi = abi else { return nil }
+        return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+    }
+
+    @_spi(WinRTInternal)
+    override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    override public init() {
+        super.init(fromAbi: try! RoActivateInstance(HString("Microsoft.UI.Xaml.Controls.RichTextBlockOverflow")))
+    }
+
+    private static let _IRichTextBlockOverflowStatics: __ABI_Microsoft_UI_Xaml_Controls.IRichTextBlockOverflowStatics = try! RoGetActivationFactory(HString("Microsoft.UI.Xaml.Controls.RichTextBlockOverflow"))
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblockoverflow.hasoverflowcontentproperty)
+    public static var hasOverflowContentProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockOverflowStatics.get_HasOverflowContentPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblockoverflow.istexttrimmedproperty)
+    public static var isTextTrimmedProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockOverflowStatics.get_IsTextTrimmedPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblockoverflow.maxlinesproperty)
+    public static var maxLinesProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockOverflowStatics.get_MaxLinesPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblockoverflow.overflowcontenttargetproperty)
+    public static var overflowContentTargetProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockOverflowStatics.get_OverflowContentTargetPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblockoverflow.paddingproperty)
+    public static var paddingProperty : WinUI.DependencyProperty! {
+        get { try! _IRichTextBlockOverflowStatics.get_PaddingPropertyImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblockoverflow.getpositionfrompoint)
+    public func getPositionFromPoint(_ point: WindowsFoundation.Point) throws -> WinUI.TextPointer! {
+        try _default.GetPositionFromPointImpl(point)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblockoverflow.baselineoffset)
+    public var baselineOffset : Double {
+        get { try! _default.get_BaselineOffsetImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblockoverflow.contentend)
+    public var contentEnd : WinUI.TextPointer! {
+        get { try! _default.get_ContentEndImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblockoverflow.contentsource)
+    public var contentSource : RichTextBlock! {
+        get { try! _default.get_ContentSourceImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblockoverflow.contentstart)
+    public var contentStart : WinUI.TextPointer! {
+        get { try! _default.get_ContentStartImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblockoverflow.hasoverflowcontent)
+    public var hasOverflowContent : Bool {
+        get { try! _default.get_HasOverflowContentImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblockoverflow.istexttrimmed)
+    public var isTextTrimmed : Bool {
+        get { try! _default.get_IsTextTrimmedImpl() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblockoverflow.maxlines)
+    public var maxLines : Int32 {
+        get { try! _default.get_MaxLinesImpl() }
+        set { try! _default.put_MaxLinesImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblockoverflow.overflowcontenttarget)
+    public var overflowContentTarget : RichTextBlockOverflow! {
+        get { try! _default.get_OverflowContentTargetImpl() }
+        set { try! _default.put_OverflowContentTargetImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblockoverflow.padding)
+    public var padding : WinUI.Thickness {
+        get { try! _default.get_PaddingImpl() }
+        set { try! _default.put_PaddingImpl(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblockoverflow.istexttrimmedchanged)
+    public lazy var isTextTrimmedChanged : Event<TypedEventHandler<RichTextBlockOverflow?, IsTextTrimmedChangedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_IsTextTrimmedChangedImpl($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_IsTextTrimmedChangedImpl($0)
+       }
+      )
+    }()
+
+    internal enum IFrameworkElementOverrides : ComposableImpl {
+        internal typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CIFrameworkElementOverrides
+        internal typealias SwiftABI = __ABI_Microsoft_UI_Xaml.IFrameworkElementOverrides
+        internal typealias Class = RichTextBlockOverflow
+        internal typealias SwiftProjection = WinRTClassWeakReference<Class>
+        internal enum Default : AbiInterface {
+            internal typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRichTextBlockOverflow
+            internal typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IRichTextBlockOverflow
+        }
+    }
+    internal typealias Composable = IFrameworkElementOverrides
+    deinit {
+        _default = nil
+    }
+}
+
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.rowdefinition)
 public final class RowDefinition : WinUI.DependencyObject {
     private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IRowDefinition
